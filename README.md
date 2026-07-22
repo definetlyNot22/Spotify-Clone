@@ -2,11 +2,14 @@
 
 A front-end clone of the Spotify web player, built using **HTML**, **CSS**, and **vanilla JavaScript** — featuring a working music player with play/pause, track switching, and a live progress bar.
 
+## 🔗 Live Preview
+_Add your GitHub Pages / hosted link here (if deployed)._
+
 ## 📸 Preview
 
 | Home — Popular & Recommended | Library — Recently Played |
 |---|---|
-| ![Spotify Clone Home](screenshots/home.png) | ![Spotify Clone Recently Played](screenshots/recently-played.png) |
+| ![Spotify Clone Home](Screenshots/Screenshot%202026-07-22%20083403.png) | ![Spotify Clone Recently Played](Screenshots/Screenshot%202026-07-22%20083451.png) |
 
 The bottom player bar stays active across both views, showing the currently playing track with live shuffle, previous, play/pause, next, and repeat controls.
 
